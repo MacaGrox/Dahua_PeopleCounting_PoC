@@ -31,5 +31,6 @@ Dahua_PeopleCounting_PoC/
 │   ├── AppendixD_PeopleCounting_TestReport_RobustnessAnalysis_HaiLamLuo_1091181.docx
 │   ├── AppendixE_PeopleCounting_RiskAnalysis_HaiLamLuo_1091181.docx
 │   └── AppendixK_Technical_Handover_Manual_HaiLamLuo_1091181.docx
+│   ├── Demo_PeopleCounting_SingleRun.mp4
 └── README.md
 ```
