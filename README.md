@@ -32,3 +32,15 @@ Dahua_PeopleCounting_PoC/
 │   ├── AppendixE_PeopleCounting_RiskAnalysis_HaiLamLuo_1091181.docx
 │   └── AppendixK_Technical_Handover_Manual_HaiLamLuo_1091181.docx
 └── README.md
+
+
+Prerequisites & Installation
+Python: 3.10 or higher (validated on Python 3.14)
+
+External Dependencies: requests (all other modules are part of the Python Standard Library)
+Hardware / Edge Rule: Dahua IPC-HDW8441X-3D configured with RuleType=NumberStat (Granularity=Hour) on Channel 1.
+
+Bashpython -m venv .venv
+.venv\Scripts\activate      # Windows
+pip install requests
+ConfigurationUpdate the configuration constants at the top of Peoplecount_SingleRun.py or Peoplecount_Midnight_Count.py before running (placeholder credentials "mosaic" are used for security):VariableDescriptionDEVICE_IPStatic IP address of the Dahua people-counting cameraUSERNAME / PASSWORDCamera HTTP Digest Authentication credentialsCHANNELCamera channel running the NumberStat rule (default: 1)STORE_IDStore identifier embedded in filename and CSV Columns B & D (e.g., "S004")HEADER_CODE / RECORD_CODEFixed ERP schema constants (10 / 15)EXPORT_DIRLocal output directory for generated CSV files (exports/)FTP_HOST / FTP_PORTTarget FTPS server host and port (default port: 21)FTP_USERNAME / FTP_PASSWORDFTPS account credentialsFTP_REMOTE_DIRDestination directory on the FTPS server (default: "/")
