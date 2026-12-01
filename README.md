@@ -32,6 +32,7 @@ Dahua_PeopleCounting_PoC/
 │   ├── AppendixE_PeopleCounting_RiskAnalysis_HaiLamLuo_1091181.docx
 │   └── AppendixK_Technical_Handover_Manual_HaiLamLuo_1091181.docx
 └── README.md
+```
 
 
 Prerequisites & Installation
