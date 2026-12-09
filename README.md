@@ -34,3 +34,8 @@ Dahua_PeopleCounting_PoC/
 │   └── Demo_PeopleCounting_SingleRun.mp4
 └── README.md
 ```
+## Requirements
+requests>=2.31.0
+
+pip install requests
+
