@@ -7,7 +7,7 @@ from pathlib import Path
 import requests
 from requests.auth import HTTPDigestAuth
 
-# Dahua camera & CGI settings, replaced with mosaict
+# Dahua camera & CGI settings, replaced with mosaic
 DEVICE_IP = "10.220.190.81"
 USERNAME = "mosaic"
 PASSWORD = "mosaic"
