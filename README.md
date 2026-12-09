@@ -35,7 +35,10 @@ Dahua_PeopleCounting_PoC/
 └── README.md
 ```
 ## Requirements
-requests>=2.31.0
 
+- **Python:** 3.10 or higher
+- **External Dependency:** `requests>=2.31.0`
+
+```bash
 pip install requests
-
+```
