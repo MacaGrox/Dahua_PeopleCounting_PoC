@@ -30,7 +30,7 @@ Dahua_PeopleCounting_PoC/
 │   ├── AppendixC_PeopleCounting_Flowchart_HaiLamLuo_1091181.pdf
 │   ├── AppendixD_PeopleCounting_TestReport_RobustnessAnalysis_HaiLamLuo_1091181.docx
 │   ├── AppendixE_PeopleCounting_RiskAnalysis_HaiLamLuo_1091181.docx
-│   ├── AppendixK_Technical_Handover_Manual_HaiLamLuo_1091181.docx
+│   ├── 08_Handover_Manual_HaiLamLuo_1091181.docx
 │   └── Demo_PeopleCounting_SingleRun.mp4
 └── README.md
 ```
